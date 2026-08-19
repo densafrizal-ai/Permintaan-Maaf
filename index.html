@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080812">
+  <title>Untuk Kamu — Sebuah Permintaan Maaf</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- BACKGROUND -->
+  <div class="background">
+    <div class="stars"></div>
+    <div class="moon"></div>
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+  </div>
+
+  <!-- MUSIC -->
+  
+    <audio
+        id="music"
+        src="music/music.mp3"
+        loop
+        preload="auto">
+    </audio>
+    
+  
+
+  <button class="music-btn" id="musicBtn" aria-label="Kontrol musik">
+    ♪
+  </button>
+
+  <!-- OPENING -->
+  <main id="app">
+
+    <section class="screen active" id="opening">
+
+      <div class="opening-content">
+
+        <p class="small-text reveal">
+          Ada sesuatu yang ingin aku sampaikan...
+        </p>
+
+        <h1 class="main-title reveal delay-1">
+          Untuk Kamu
+        </h1>
+
+        <p class="opening-sub reveal delay-2">
+          Sebuah surat yang mungkin seharusnya sudah aku tulis
+          sejak pertama kali aku sadar bahwa aku salah.
+        </p>
+
+        <button class="primary-btn reveal delay-3" id="startBtn">
+          Buka surat
+          <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ENVELOPE -->
+    <section class="screen" id="envelopeScreen">
+
+      <div class="envelope-wrapper">
+
+        <p class="scene-label">
+          Untuk seseorang yang ingin aku mintai maaf...
+        </p>
+
+        <div class="envelope" id="envelope">
+
+          <div class="envelope-back"></div>
+
+          <div class="letter-paper">
+            <span>Untuk kamu</span>
+          </div>
+
+          <div class="envelope-front"></div>
+
+          <div class="envelope-flap"></div>
+
+        </div>
+
+        <button class="primary-btn" id="openEnvelopeBtn">
+          Buka perlahan
+          <span>♡</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- LETTER -->
+    <section class="screen" id="letterScreen">
+
+      <div class="letter-container">
+
+        <div class="letter-header">
+          <span class="line"></span>
+          <span>SEBUAH SURAT</span>
+          <span class="line"></span>
+        </div>
+
+        <h2>
+          Untuk kamu,
+        </h2>
+
+        <div class="letter-text" id="letterText"></div>
+
+        <button class="primary-btn hidden" id="nextBtn">
+          Lanjut
+          <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- REALIZATION -->
+    <section class="screen" id="realizationScreen">
+
+      <div class="section-container">
+
+        <p class="scene-label">Aku mulai mengerti...</p>
+
+        <h2 class="section-title">
+          Bukan tentang<br>
+          apa yang aku maksud.
+        </h2>
+
+        <p class="section-description">
+          Tapi tentang bagaimana perkataan aku sampai
+          kepada hati kamu.
+        </p>
+
+        <div class="cards">
+
+          <button class="thought-card" data-message="Aku salah karena bercanda tanpa memikirkan batasnya.">
+            <span>01</span>
+            <strong>Aku salah.</strong>
+            <small>Klik untuk membaca</small>
+          </button>
+
+          <button class="thought-card" data-message="Aku sadar bahwa niat bercanda tidak membuat rasa tidak nyaman menjadi tidak berarti.">
+            <span>02</span>
+            <strong>Aku sadar.</strong>
+            <small>Klik untuk membaca</small>
+          </button>
+
+          <button class="thought-card" data-message="Aku menyesal karena candaan yang bagi aku sederhana ternyata bisa membuat kamu merasa tidak dihargai.">
+            <span>03</span>
+            <strong>Aku menyesal.</strong>
+            <small>Klik untuk membaca</small>
+          </button>
+
+          <button class="thought-card" data-message="Aku ingin belajar menjaga ucapan, menghargai batasan, dan tidak mengulangi kesalahan yang sama.">
+            <span>04</span>
+            <strong>Aku mau berubah.</strong>
+            <small>Klik untuk membaca</small>
+          </button>
+
+        </div>
+
+        <div class="message-box" id="messageBox">
+          <button class="close-message" id="closeMessage">×</button>
+          <p id="cardMessage"></p>
+        </div>
+
+        <button class="primary-btn" id="realizationNext">
+          Aku ingin mengatakan sesuatu
+          <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- TIMELINE -->
+    <section class="screen" id="timelineScreen">
+
+      <div class="section-container">
+
+        <p class="scene-label">Perjalanan kecil dalam pikiran Aku</p>
+
+        <h2 class="section-title">
+          Dari candaan<br>
+          menjadi pelajaran.
+        </h2>
+
+        <div class="timeline">
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <small>AWAL</small>
+              <h3>Aku bercanda</h3>
+              <p>
+                Tanpa benar-benar memikirkan bagaimana kata-kata itu
+                akan terdengar dari sisi kamu.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <small>KEMUDIAN</small>
+              <h3>Aku melihat akibatnya</h3>
+              <p>
+                Aku mulai mengerti bahwa sesuatu yang aku anggap ringan
+                ternyata bisa membuat kamu merasa tidak nyaman.
+              </p>
+            </div>
+          </div>
+
+          <div class="timeline-item">
+            <span class="timeline-dot"></span>
+            <div>
+              <small>SEKARANG</small>
+              <h3>Aku belajar</h3>
+              <p>
+                Bahwa menjaga seseorang juga berarti menjaga batas,
+                ucapan, dan perasaan yang ada di antara kita.
+              </p>
+            </div>
+          </div>
+
+        </div>
+
+        <button class="primary-btn" id="timelineNext">
+          Baca pesan terakhir
+          <span>→</span>
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <section class="screen" id="finalScreen">
+
+      <div class="final-container">
+
+        <div class="heart-symbol">♡</div>
+
+        <p class="scene-label">
+          Sebelum surat ini selesai...
+        </p>
+
+        <h2 class="final-title">
+          Aku tidak meminta<br>
+          semuanya kembali<br>
+          seperti semula.
+        </h2>
+
+        <p class="final-text">
+          Aku cuma berharap kamu tahu bahwa aku benar-benar
+          menyesal.
+        </p>
+
+        <button class="secret-btn" id="secretBtn">
+          Ada satu hal lagi...
+        </button>
+
+        <div class="secret-message" id="secretMessage">
+
+          <p>
+            Maaf untuk candaan yang terlalu jauh.
+          </p>
+
+          <p>
+            Maaf untuk batas yang tidak aku jaga.
+          </p>
+
+          <p>
+            Dan maaf untuk rasa tidak nyaman
+            yang mungkin pernah aku tinggalkan.
+          </p>
+
+          <div class="final-divider"></div>
+
+          <p class="big-message">
+            Aku akan belajar menjadi seseorang
+            yang lebih mampu menghargai kamu.
+          </p>
+
+          <button class="finish-btn" id="finishBtn">
+            Terima kasih sudah membaca 🤍
+          </button>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- END -->
+    <section class="screen" id="endScreen">
+
+      <div class="end-container">
+
+        <div class="heart-animation">
+          ♥
+        </div>
+
+        <h2>
+          Sampai di sini dulu.
+        </h2>
+
+        <p>
+          Semoga kata-kata ini tidak hanya berhenti
+          sebagai tulisan di layar.
+        </p>
+
+        <p class="end-small">
+          — dari seseorang yang sedang belajar menjadi lebih baik.
+        </p>
+
+        <button class="restart-btn" id="restartBtn">
+          Baca lagi
+        </button>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
